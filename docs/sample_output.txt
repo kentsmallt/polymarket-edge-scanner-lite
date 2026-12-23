@@ -1,0 +1,40 @@
+Polymarket Edge Scanner Lite | 2026-12-23 11:46 UTC | markets=300 events=300
+
+[1] Widest spreads (eligible markets: 144)
+spread    bid    ask  spr%mid      24h vol  market
+ 0.488  0.001  0.489    199.2       83,474  Exact Score: Any Other Score?
+ 0.189  0.001  0.190    197.9       73,436  Exact Score: Any Other Score?
+ 0.080  0.270  0.350     25.8       40,344  Counter-Strike: Chaos Enforcers vs WW Team (BO3) - LG UltraG
+ 0.040  0.470  0.510      8.2       32,592  Goyang vs. Daegu Pegasus
+ 0.030  0.120  0.150     22.2       55,813  Will Anthropic have the best AI model at the end of December
+ 0.030  0.390  0.420      7.4       42,835  Variational FDV above $1B one day after launch?
+ 0.030  0.460  0.490      6.3       31,560  Will the average Ornn B300 rental price in December 2026 be 
+ 0.027  0.429  0.456      6.1       23,679  Will the average Ornn H200 rental price in December 2026 be 
+ 0.025  0.935  0.960      2.6       28,160  Will the price of Bitcoin be above $40,000 on December 29?
+ 0.025  0.317  0.342      7.6       13,666  Will 5 Jensen Huang affairs be reported by December 31?
+
+[2] CLOB depth imbalance (+/-5c of mid; inspected 15)
+ imbal    bid    ask       bid$       ask$  market
+-0.867  0.910  0.920      1,905     26,763  US x Iran effective ceasefire continues through December 25,
+ 0.777  0.356  0.372        636         80  Will Elon Musk post 165-189 tweets from December 21 to Decem
+ 0.601  0.291  0.292    306,857     76,583  Will J.D. Vance win the 2028 Republican presidential nominat
+-0.451  0.295  0.316      1,567      4,143  Will Variational launch a token by December 31, 2026?
+ 0.443  0.140  0.150    155,819     60,203  Will there be no change in Fed interest rates after the Janu
+-0.366  0.890  0.900     10,806     23,292  Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - Eur
+-0.306  0.510  0.520     10,814     20,349  Will Bitcoin reach $50,000 in December?
+-0.290  0.730  0.750      2,071      3,763  US x Iran effective ceasefire continues through December 31,
+ 0.259  0.145  0.147      8,485      4,995  Will Bitcoin dip to $40,000 by December 31, 2026?
+-0.242  0.130  0.140      1,409      2,308  Will Thinking Machines default before 2028?
+
+[3] NegRisk parity (events: 112)
+legs  sumYES      dev   gAsks clobAsks      24h vol  event
+   3  0.9850  -0.0150  1.0000   1.0200       23,505  Rasisalai United vs. Prachuap FC
+  61  0.9650  -0.0350  0.9990   0.9990      510,569  Democratic Presidential Nominee 2028
+  20  0.9770  -0.0230  0.9990   0.9990       49,318  EPL: 2027 Champion
+   7  0.9555  -0.0445  0.9960   0.9960       23,248  OpenAI IPO Closing Market Cap
+  16  0.9960  -0.0040  1.0050   1.0050      120,664  Venezuela leader end of 2026?
+  21  0.9945  -0.0055  1.0050        -       10,490  Next Prime Minister of Spain?
+   5  1.0005  +0.0005  1.0060        -      625,493  Elon Musk # tweets December 21 - December 23, 2026?
+  30  0.9865  -0.0135  1.0060        -      262,368  Next Prime Minister of Serbia?
+   8  0.9930  -0.0070  1.0070        -       26,050  Elon Musk # tweets in December 2026?
+   8  0.9955  -0.0045  1.0080        -       10,572  How many different countries will the US conduct milita
